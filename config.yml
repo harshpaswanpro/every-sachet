@@ -1,0 +1,14 @@
+# A daily vitamin powder in sachets. Does every sachet get the same dose of a vitamin that is only 2.5 micrograms?
+dose: 2.5            # micrograms of vitamin in one sachet (the size of a daily dose of vitamin B12)
+density: 1.3         # grams per cubic centimetre, vitamin and carrier
+main: 150            # micrometres, grain size of the powder around it
+ways:                # how the vitamin goes into the mixer. grain in micrometres, share = vitamin in one grain
+  coarse: {name: As it comes, grain: 100, share: 1.0}
+  fine: {name: Ground fine, grain: 20, share: 1.0}
+  premix: {name: Mixed on a carrier first, grain: 120, share: 0.001}
+minutes: [5, 20, 60]
+start: 3.0           # spread at the start (300%), when the vitamin lies in one place
+tau: 4               # minutes. My guess: the spread that is left falls by 63% every 4 minutes
+sift: 0.03           # my guess: grains of another size move apart again on the way to the sachet
+limit: 0.15          # a sachet is fine when it has 85 to 115% of the dose
+sachets: 20000
